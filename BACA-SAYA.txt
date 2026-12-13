@@ -1,0 +1,25 @@
+Little Genius World — website jualan dan demo awam
+
+Buka index.html dalam Chrome untuk mencuba secara tempatan.
+
+Fail untuk GitHub
+  index.html
+  demo.js
+  netlify.toml
+  KREDIT-AUDIO.txt
+  assets/maskot.png
+  assets/cat.mp3
+  assets/cow.mp3
+  assets/correct.wav
+  assets/retry.wav
+  BACA-SAYA.txt (pilihan)
+
+Muat naik kandungan folder ini ke akar repository GitHub. Kekalkan folder
+assets di sebelah index.html. Di Netlify, kosongkan Build command.
+netlify.toml menetapkan direktori penerbitan kepada "." (akar repository).
+
+Simpan kit 30 permainan berbayar di lokasi peribadi. Kekalkan fail
+KREDIT-AUDIO.txt bersama rakaman haiwan.
+
+Pilihan narasi peranti dimatikan pada permulaan dan bergantung pada suara
+tempatan yang tersedia. Rakaman narator siap produksi belum disertakan.

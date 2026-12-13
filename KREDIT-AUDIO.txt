@@ -1,0 +1,17 @@
+Kredit audio / Audio credits
+
+Kucing / Cat — Meow.ogg, Dan Crosby (Dcrosby). Rakaman kucing Silas.
+https://commons.wikimedia.org/wiki/File:Meow.ogg
+CC BY-SA 3.0 Unported — https://creativecommons.org/licenses/by-sa/3.0/
+Versi assets/cat.mp3 ditukar ke MP3 mono dan direndahkan 5 dB.
+The modified recording is distributed under CC BY-SA 3.0 Unported.
+
+Lembu / Cow — Mudchute cow 1.ogg, Secretlondon. Rakaman dari Mudchute City Farm.
+https://commons.wikimedia.org/wiki/File:Mudchute_cow_1.ogg
+CC BY-SA 2.5 Generic — https://creativecommons.org/licenses/by-sa/2.5/
+Versi assets/cow.mp3 ditukar ke MP3 mono dan direndahkan 5 dB.
+The modified recording is distributed under CC BY-SA 2.5 Generic.
+
+Kedua-dua lesen membenarkan pengedaran komersial dengan atribusi dan syarat
+ShareAlike untuk rakaman yang diubah. Sertakan kredit ini bersama rakaman.
+Nada maklum balas correct.wav dan retry.wav dijana khas untuk demo ini.
